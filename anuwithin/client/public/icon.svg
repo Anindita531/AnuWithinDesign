@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="256" cy="256" r="256" fill="url(#grad)"/>
+  
+  <!-- Star -->
+  <path d="M256 120L283 198L368 198L298 246L326 324L256 276L186 324L214 246L144 198L229 198L256 120Z" fill="white" opacity="0.9"/>
+  
+  <!-- Heart -->
+  <path d="M256 340C238 322 210 304 210 280C210 264 222 252 238 252C247 252 255 256 262C257 256 265 252 274 252C290 252 302 264 302 280C302 304 274 322 256 340Z" fill="white"/>
+</svg>
